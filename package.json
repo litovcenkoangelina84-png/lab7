@@ -1,0 +1,29 @@
+{
+  "name": "lab7",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "basiclightbox": "^5.0.4",
+    "flatpickr": "^4.6.13",
+    "izitoast": "^1.4.0",
+    "simplelightbox": "^2.14.3",
+    "vite": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/litovcenkoangelina84-png/lab7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/litovcenkoangelina84-png/lab7/issues"
+  },
+  "homepage": "https://github.com/litovcenkoangelina84-png/lab7#readme",
+  "description": ""
+}
